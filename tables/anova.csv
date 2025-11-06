@@ -1,0 +1,5 @@
+Source of variation,Sum of Squares,df,F-value,p-value,Interpretation
+Financial stress (fincur_label),2.15 × 10?,4,1644.65,< 0.001,Very strong main effect: higher financial stress is associated with higher depression levels.
+Housing stability (living_sit_label),4.66 × 10?,2,713.47,< 0.001,Strong main effect: housing insecurity is associated with higher depression levels.
+Interaction (Finance × Housing),1.45 × 10³,8,5.55,< 0.001,Significant interaction: the impact of financial stress depends on housing stability.
+Residual,2.33 × 10?,71 383,—,—,Within-group variability not explained by the factors.
